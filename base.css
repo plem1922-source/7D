@@ -1,0 +1,57 @@
+/* base.css — reset, เลย์เอาต์หลัก, ตัวอักษร (Mobile First) */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-tap-highlight-color: transparent;
+}
+body.has-sheet { overflow: hidden; }
+
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: calc(16px + env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom));
+}
+body.phase-setup .app,
+body.phase-needNewWeek .app { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+
+.view { display: flex; flex-direction: column; gap: 14px; }
+.view-center { padding-top: 8px; }
+
+.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.page-title { font-size: 1.5rem; line-height: 1.25; font-weight: 700; }
+.page-sub { color: var(--muted); font-size: .9375rem; }
+.hello { padding: 8px 2px 4px; }
+
+.muted { color: var(--muted); }
+.note { color: var(--muted); font-size: .875rem; }
+.note-warn { color: var(--warn-text); }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.banners { display: flex; flex-direction: column; gap: 10px; margin-bottom: 12px; }
+
+.sep { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
+
+/* iPad / จอใหญ่ */
+@media (min-width: 768px) {
+  .app { max-width: 720px; padding-left: 24px; padding-right: 24px; }
+  .page-title { font-size: 1.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

@@ -1,0 +1,57 @@
+/* theme.css — ค่าสี/ขนาดทั้งหมด (โทน Sage #6FA287, ขาว, เทา) + Dark Mode ตามระบบ */
+:root {
+  color-scheme: light dark;
+
+  --sage: #6FA287;          /* สีหลัก (พื้นการ์ดหลัก แถบ progress) */
+  --sage-strong: #3F7258;   /* ตัวอักษร/ลิงก์สีเขียวบนพื้นอ่อน (contrast ≥ 4.5) */
+  --sage-soft: #E6F0EA;     /* พื้นอ่อน */
+  --on-sage: #10291D;       /* ตัวอักษรบนพื้น sage */
+
+  --bg: #F6F8F6;
+  --surface: #FFFFFF;
+  --surface-2: #F0F3F1;
+  --line: #E1E6E3;
+  --text: #1B2420;
+  --muted: #5F6B65;
+
+  --warn-bg: #FBF1DC;
+  --warn-text: #7A5200;
+  --danger-bg: #FBE9E5;
+  --danger-text: #A23B2A;
+  --danger: #C0553F;
+  --ok-bg: #E2F1E8;
+  --ok-text: #25593F;
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 1px 2px rgba(20, 40, 30, .05), 0 4px 14px rgba(20, 40, 30, .05);
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Leelawadee UI", "Noto Sans Thai", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --cat-0: #6FA287; --cat-1: #5B9EB5; --cat-2: #8C86C9; --cat-3: #C9A24B;
+  --cat-4: #CD7F8F; --cat-5: #D98C5F; --cat-6: #5FB3A8; --cat-7: #9AA39E;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sage-strong: #8FC4A6;
+    --sage-soft: #1E2B24;
+
+    --bg: #121614;
+    --surface: #1A201D;
+    --surface-2: #232B27;
+    --line: #2C3631;
+    --text: #E8EEEA;
+    --muted: #9AA7A0;
+
+    --warn-bg: #33290F;
+    --warn-text: #F0C970;
+    --danger-bg: #3A1F1A;
+    --danger-text: #F2A294;
+    --danger: #E0735C;
+    --ok-bg: #1E3327;
+    --ok-text: #9AD6B3;
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3);
+  }
+}
